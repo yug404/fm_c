@@ -1,6 +1,5 @@
 #include <stdio.h>
 #include <string.h>
-/* Each recursive call prints one run, then processes the remaining suffix. */
 void compress(const char *s) {
     if (*s == '\0') return;
     size_t count = 1; while (s[count] && s[count] == s[0]) count++;
