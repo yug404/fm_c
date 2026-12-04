@@ -1,5 +1,4 @@
 #include <stdio.h>
-/* F(0) = 0, F(1) = 1. Memoization keeps recursion efficient. */
 unsigned long long fib(int n, unsigned long long memo[]) {
     if (n < 2) return (unsigned long long)n;
     if (memo[n] == 0) memo[n] = fib(n - 1, memo) + fib(n - 2, memo);
