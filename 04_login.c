@@ -1,7 +1,7 @@
 #include <stdio.h>
 #include <string.h>
 int main(void) {
-    const char password[] = "formula123"; /* Demonstration only; replace for testing. */
+    const char password[] = "formula123";
     char input[128];
     for (int attempt = 1; attempt <= 3; attempt++) {
         printf("Password (attempt %d of 3): ", attempt);
